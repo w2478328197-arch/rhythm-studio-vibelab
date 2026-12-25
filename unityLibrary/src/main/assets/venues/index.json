@@ -1,0 +1,30 @@
+{
+ "format": 1,
+ "venues": [
+  {
+   "id": "lake_day",
+   "title": "山顶湖泊",
+   "file": "lake_day.jpg"
+  },
+  {
+   "id": "sunset",
+   "title": "日落",
+   "file": "sunset.jpg"
+  },
+  {
+   "id": "night_lake",
+   "title": "星夜湖泊",
+   "file": "night_lake.jpg"
+  },
+  {
+   "id": "rooftop",
+   "title": "城市天台",
+   "file": "rooftop.jpg"
+  },
+  {
+   "id": "aurora",
+   "title": "极光",
+   "file": "aurora.jpg"
+  }
+ ]
+}

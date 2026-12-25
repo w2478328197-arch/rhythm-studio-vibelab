@@ -1,0 +1,11 @@
+/build/
+/.gradle/
+/.cxx/
+/launcher/build/
+/unityLibrary/build/
+/unityLibrary/.cxx/
+/unityLibrary/xrmanifest.androidlib/build/
+/unityLibrary/symbols/
+/local.properties
+*.apk
+*_BurstDebugInformation_DoNotShip/

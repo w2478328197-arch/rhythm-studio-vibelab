@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "processor_revision": "il2cpp-prebuild-v6",
+ "il2cpp_so_sha256": "8161410d6f17605951338fad4b6af1682c46a7c121a5ae0f53ec5561155b7a17",
+ "global_metadata_sha256": "80018690869fec4a1d3ed2dd9b1ef15f8c0e825d0a8117619fb20717602e7870",
+ "unity_version": "6000.3.30f1",
+ "unity_template_version": "23",
+ "ndk_version": "27.2.12479018",
+ "abi": [
+  "arm64-v8a"
+ ],
+ "target_sdk": 36,
+ "native_inventory": [
+  {
+   "name": "libUnityOpenXR.so",
+   "sha256": "8e6bec614d30ea441a8e744f86fd1bf33cdef269e884279af4e2a902a0ecea77"
+  },
+  {
+   "name": "libUnityOpenXRHands.so",
+   "sha256": "db1caa9675ab47bce260c3219de0f98ea6d169549152e7f315587aca25259742"
+  },
+  {
+   "name": "lib_burst_generated.so",
+   "sha256": "7d9bb5bdae25ac185766ad97088db8ec77d93743e17cc143cf1ac60207592493"
+  },
+  {
+   "name": "libil2cpp.so",
+   "sha256": "8161410d6f17605951338fad4b6af1682c46a7c121a5ae0f53ec5561155b7a17"
+  },
+  {
+   "name": "libmain.so",
+   "sha256": "6290bdb70e31ad2c56c075bc82bab675dd85dcbed60f4f0db4374e634cdcb1af"
+  },
+  {
+   "name": "libopenxr_loader.so",
+   "sha256": "2afa03c81a2165bb58d554635bd1065a378e05add44535adbe9e02026d83f6ea"
+  },
+  {
+   "name": "libopenxr_pico.so",
+   "sha256": "1294c73259f471655b6e805e49f0d6fbc19940308f507be14c6dda685569efe7"
+  },
+  {
+   "name": "libpxrplatformloader.so",
+   "sha256": "67f092e8aad6d573e6362f35ccc98bd2eabf737526f35f325428c5741b8d033d"
+  },
+  {
+   "name": "libunity.so",
+   "sha256": "724ba707cf64bc5d595ded17b9f24e8c4411933c7ba40d5d33756719da080dab"
+  }
+ ],
+ "generated_at": "2026-12-25T08:05:39Z"
+}

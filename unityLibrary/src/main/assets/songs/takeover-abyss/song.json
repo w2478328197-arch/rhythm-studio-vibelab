@@ -1,0 +1,143 @@
+{
+  "id": "takeover-abyss",
+  "title": "Takeover (Abyss)",
+  "artist": "Deva / Kuesopop",
+  "audio": "audio.ogg",
+  "duration": 210.259592,
+  "bpm": 128,
+  "offset": 0.035,
+  "charts": {
+    "box.easy": {
+      "file": "chart.easy.json",
+      "format": 2,
+      "notes": 252,
+      "duration": 210.259592
+    },
+    "box.normal": {
+      "file": "chart.normal.json",
+      "format": 2,
+      "notes": 339,
+      "duration": 210.259592
+    },
+    "box.hard": {
+      "file": "chart.hard.json",
+      "format": 2,
+      "notes": 565,
+      "duration": 210.259592
+    },
+    "sword.easy": {
+      "file": "chart.sword.easy.json",
+      "format": 2,
+      "notes": 313,
+      "duration": 210.259592
+    },
+    "sword.normal": {
+      "file": "chart.sword.normal.json",
+      "format": 2,
+      "notes": 424,
+      "duration": 210.259592
+    },
+    "sword.hard": {
+      "file": "chart.sword.hard.json",
+      "format": 2,
+      "notes": 688,
+      "duration": 210.259592
+    },
+    "box.intro": {
+      "file": "chart.intro.json",
+      "format": 2,
+      "notes": 183,
+      "duration": 210.259592
+    },
+    "box.advanced": {
+      "file": "chart.advanced.json",
+      "format": 2,
+      "notes": 443,
+      "duration": 210.259592
+    },
+    "sword.intro": {
+      "file": "chart.sword.intro.json",
+      "format": 2,
+      "notes": 226,
+      "duration": 210.259592
+    },
+    "sword.advanced": {
+      "file": "chart.sword.advanced.json",
+      "format": 2,
+      "notes": 549,
+      "duration": 210.259592
+    }
+  },
+  "stats": {
+    "box.easy": {
+      "notes": 252,
+      "hpm": 64.21,
+      "bodyMoves": 27,
+      "peakHPM": 78,
+      "kcalPerKg": 0.30471203783768075
+    },
+    "sword.easy": {
+      "notes": 313,
+      "hpm": 84.18,
+      "bodyMoves": 18,
+      "peakHPM": 96,
+      "kcalPerKg": 0.3503149297200117
+    },
+    "box.normal": {
+      "notes": 339,
+      "hpm": 89.03,
+      "bodyMoves": 27,
+      "peakHPM": 114,
+      "kcalPerKg": 0.3556329152576783
+    },
+    "sword.normal": {
+      "notes": 424,
+      "hpm": 113.86,
+      "bodyMoves": 25,
+      "peakHPM": 132,
+      "kcalPerKg": 0.4250134581816761
+    },
+    "box.hard": {
+      "notes": 565,
+      "hpm": 153.52,
+      "bodyMoves": 27,
+      "peakHPM": 192,
+      "kcalPerKg": 0.48823862964100506
+    },
+    "sword.hard": {
+      "notes": 688,
+      "hpm": 188.05,
+      "bodyMoves": 29,
+      "peakHPM": 210,
+      "kcalPerKg": 0.5789456403193896
+    },
+    "box.intro": {
+      "notes": 183,
+      "hpm": 44.52,
+      "bodyMoves": 27,
+      "peakHPM": 60,
+      "kcalPerKg": 0.26398920268934156
+    },
+    "box.advanced": {
+      "notes": 443,
+      "hpm": 118.71,
+      "bodyMoves": 27,
+      "peakHPM": 144,
+      "kcalPerKg": 0.41679012601101934
+    },
+    "sword.intro": {
+      "notes": 226,
+      "hpm": 59.36,
+      "bodyMoves": 18,
+      "peakHPM": 72,
+      "kcalPerKg": 0.29918834457167964
+    },
+    "sword.advanced": {
+      "notes": 549,
+      "hpm": 148.39,
+      "bodyMoves": 29,
+      "peakHPM": 168,
+      "kcalPerKg": 0.5002981188508493
+    }
+  }
+}

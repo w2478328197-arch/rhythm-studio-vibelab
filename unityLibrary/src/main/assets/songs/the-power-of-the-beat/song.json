@@ -1,0 +1,143 @@
+{
+  "id": "the-power-of-the-beat",
+  "title": "The Power Of The Beat",
+  "artist": "Play House",
+  "audio": "audio.ogg",
+  "duration": 161.612925,
+  "bpm": 124,
+  "offset": 0.035,
+  "charts": {
+    "box.easy": {
+      "file": "chart.easy.json",
+      "format": 2,
+      "notes": 190,
+      "duration": 161.612925
+    },
+    "box.normal": {
+      "file": "chart.normal.json",
+      "format": 2,
+      "notes": 255,
+      "duration": 161.612925
+    },
+    "box.hard": {
+      "file": "chart.hard.json",
+      "format": 2,
+      "notes": 425,
+      "duration": 161.612925
+    },
+    "sword.easy": {
+      "file": "chart.sword.easy.json",
+      "format": 2,
+      "notes": 245,
+      "duration": 161.612925
+    },
+    "sword.normal": {
+      "file": "chart.sword.normal.json",
+      "format": 2,
+      "notes": 329,
+      "duration": 161.612925
+    },
+    "sword.hard": {
+      "file": "chart.sword.hard.json",
+      "format": 2,
+      "notes": 534,
+      "duration": 161.612925
+    },
+    "box.intro": {
+      "file": "chart.intro.json",
+      "format": 2,
+      "notes": 137,
+      "duration": 161.612925
+    },
+    "box.advanced": {
+      "file": "chart.advanced.json",
+      "format": 2,
+      "notes": 333,
+      "duration": 161.612925
+    },
+    "sword.intro": {
+      "file": "chart.sword.intro.json",
+      "format": 2,
+      "notes": 180,
+      "duration": 161.612925
+    },
+    "sword.advanced": {
+      "file": "chart.sword.advanced.json",
+      "format": 2,
+      "notes": 430,
+      "duration": 161.612925
+    }
+  },
+  "stats": {
+    "box.easy": {
+      "notes": 190,
+      "hpm": 63.11,
+      "bodyMoves": 20,
+      "peakHPM": 84,
+      "kcalPerKg": 0.23081939658751055
+    },
+    "sword.easy": {
+      "notes": 245,
+      "hpm": 82.42,
+      "bodyMoves": 23,
+      "peakHPM": 102,
+      "kcalPerKg": 0.2826222424666712
+    },
+    "box.normal": {
+      "notes": 255,
+      "hpm": 87.25,
+      "bodyMoves": 20,
+      "peakHPM": 114,
+      "kcalPerKg": 0.26899869417604777
+    },
+    "sword.normal": {
+      "notes": 329,
+      "hpm": 111.38,
+      "bodyMoves": 29,
+      "peakHPM": 132,
+      "kcalPerKg": 0.33848372839672336
+    },
+    "box.hard": {
+      "notes": 425,
+      "hpm": 150.36,
+      "bodyMoves": 20,
+      "peakHPM": 198,
+      "kcalPerKg": 0.3685057347489619
+    },
+    "sword.hard": {
+      "notes": 534,
+      "hpm": 184.14,
+      "bodyMoves": 38,
+      "peakHPM": 222,
+      "kcalPerKg": 0.45752596013425073
+    },
+    "box.intro": {
+      "notes": 137,
+      "hpm": 43.44,
+      "bodyMoves": 20,
+      "peakHPM": 60,
+      "kcalPerKg": 0.2003943053583386
+    },
+    "box.advanced": {
+      "notes": 333,
+      "hpm": 116.2,
+      "bodyMoves": 20,
+      "peakHPM": 150,
+      "kcalPerKg": 0.3149397229052234
+    },
+    "sword.intro": {
+      "notes": 180,
+      "hpm": 58.29,
+      "bodyMoves": 23,
+      "peakHPM": 72,
+      "kcalPerKg": 0.24461634071146784
+    },
+    "sword.advanced": {
+      "notes": 430,
+      "hpm": 145.53,
+      "bodyMoves": 38,
+      "peakHPM": 174,
+      "kcalPerKg": 0.3983436303719865
+    }
+  }
+}

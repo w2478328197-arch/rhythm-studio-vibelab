@@ -1,0 +1,143 @@
+{
+  "id": "hear-what-they-say",
+  "title": "Hear What They Say",
+  "artist": "Kevin MacLeod",
+  "audio": "audio.ogg",
+  "duration": 137.639184,
+  "bpm": 116,
+  "offset": 0.025,
+  "charts": {
+    "box.easy": {
+      "file": "chart.easy.json",
+      "format": 2,
+      "notes": 158,
+      "duration": 137.639184
+    },
+    "box.normal": {
+      "file": "chart.normal.json",
+      "format": 2,
+      "notes": 213,
+      "duration": 137.639184
+    },
+    "box.hard": {
+      "file": "chart.hard.json",
+      "format": 2,
+      "notes": 355,
+      "duration": 137.639184
+    },
+    "sword.easy": {
+      "file": "chart.sword.easy.json",
+      "format": 2,
+      "notes": 205,
+      "duration": 137.639184
+    },
+    "sword.normal": {
+      "file": "chart.sword.normal.json",
+      "format": 2,
+      "notes": 277,
+      "duration": 137.639184
+    },
+    "sword.hard": {
+      "file": "chart.sword.hard.json",
+      "format": 2,
+      "notes": 451,
+      "duration": 137.639184
+    },
+    "box.intro": {
+      "file": "chart.intro.json",
+      "format": 2,
+      "notes": 115,
+      "duration": 137.639184
+    },
+    "box.advanced": {
+      "file": "chart.advanced.json",
+      "format": 2,
+      "notes": 279,
+      "duration": 137.639184
+    },
+    "sword.intro": {
+      "file": "chart.sword.intro.json",
+      "format": 2,
+      "notes": 150,
+      "duration": 137.639184
+    },
+    "sword.advanced": {
+      "file": "chart.sword.advanced.json",
+      "format": 2,
+      "notes": 363,
+      "duration": 137.639184
+    }
+  },
+  "stats": {
+    "box.easy": {
+      "notes": 158,
+      "hpm": 61.9,
+      "bodyMoves": 16,
+      "peakHPM": 78,
+      "kcalPerKg": 0.1943484065086749
+    },
+    "sword.easy": {
+      "notes": 205,
+      "hpm": 81.08,
+      "bodyMoves": 19,
+      "peakHPM": 96,
+      "kcalPerKg": 0.2373435119609784
+    },
+    "box.normal": {
+      "notes": 213,
+      "hpm": 85.88,
+      "bodyMoves": 16,
+      "peakHPM": 108,
+      "kcalPerKg": 0.2262243934720032
+    },
+    "sword.normal": {
+      "notes": 277,
+      "hpm": 109.85,
+      "bodyMoves": 25,
+      "peakHPM": 132,
+      "kcalPerKg": 0.2829378907596261
+    },
+    "box.hard": {
+      "notes": 355,
+      "hpm": 147.78,
+      "bodyMoves": 16,
+      "peakHPM": 180,
+      "kcalPerKg": 0.3092123960286716
+    },
+    "sword.hard": {
+      "notes": 451,
+      "hpm": 181.34,
+      "bodyMoves": 35,
+      "peakHPM": 216,
+      "kcalPerKg": 0.3891535320440293
+    },
+    "box.intro": {
+      "notes": 115,
+      "hpm": 43.16,
+      "bodyMoves": 16,
+      "peakHPM": 54,
+      "kcalPerKg": 0.16891796121200373
+    },
+    "box.advanced": {
+      "notes": 279,
+      "hpm": 114.65,
+      "bodyMoves": 16,
+      "peakHPM": 138,
+      "kcalPerKg": 0.2645662024786765
+    },
+    "sword.intro": {
+      "notes": 150,
+      "hpm": 57.11,
+      "bodyMoves": 19,
+      "peakHPM": 72,
+      "kcalPerKg": 0.20534923507764485
+    },
+    "sword.advanced": {
+      "notes": 363,
+      "hpm": 142.98,
+      "bodyMoves": 35,
+      "peakHPM": 168,
+      "kcalPerKg": 0.33974513239897586
+    }
+  }
+}

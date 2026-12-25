@@ -1,0 +1,71 @@
+WSOS Live Studio — CC0-1.0 Universal
+https://wsos.app/media/music/LICENSES.json
+https://creativecommons.org/publicdomain/zero/1.0/
+Local MP3 transcodes. Title | BPM | offset (s) | original recording
+Market Day Bounce | 105.999 | 0.5 | https://wsos.app/media/music/market-day-bounce.m4a
+Grease Monkey Groove | 107.998 | 0.5 | https://wsos.app/media/music/grease-monkey-groove.m4a
+Chrome Highway | 112.002 | 0.5 | https://wsos.app/media/music/chrome-highway.m4a
+Saturday Braai | 113.997 | 0.5 | https://wsos.app/media/music/saturday-braai.m4a
+Bright Side Street | 116 | 0.5 | https://wsos.app/media/music/bright-side-street.m4a
+Satin Elevator | 118.003 | 0.5 | https://wsos.app/media/music/satin-elevator.m4a
+Lagos Midnight Market | 120 | 2 | https://wsos.app/media/music/lagos-midnight-market.m4a
+Low Tide Lantern | 120 | 0.5 | https://wsos.app/media/music/low-tide-lantern.m4a
+Morning Lap | 120 | 0.5 | https://wsos.app/media/music/morning-lap.m4a
+Roller Rink Royale | 122.002 | 0.5 | https://wsos.app/media/music/roller-rink-royale.m4a
+Neon Floor | 123.998 | 0.5 | https://wsos.app/media/music/neon-floor.m4a
+Rooftop Clave | 123.998 | 0.5 | https://wsos.app/media/music/rooftop-clave.m4a
+Warehouse Semaphore | 125 | 0.5 | https://wsos.app/media/music/warehouse-semaphore.m4a
+Bolt Cutter Bounce | 125.998 | 0.5 | https://wsos.app/media/music/bolt-cutter-bounce.m4a
+Gold Confetti Drop | 125.998 | 0.5 | https://wsos.app/media/music/gold-confetti-drop.m4a
+Rubber Floor | 126.998 | 0.5 | https://wsos.app/media/music/rubber-floor.m4a
+Stadium Spark | 128 | 0.5 | https://wsos.app/media/music/stadium-spark.m4a
+Prism Horizon | 136.003 | 0.5 | https://wsos.app/media/music/prism-horizon.m4a
+Altitude Letters | 137.997 | 0.5 | https://wsos.app/media/music/altitude-letters.m4a
+Northern Relay | 140.003 | 0.5 | https://wsos.app/media/music/northern-relay.m4a
+Obsidian Steps | 140.003 | 0.5 | https://wsos.app/media/music/obsidian-steps.m4a
+Iron Gate Anthem | 144 | 1.666667 | https://wsos.app/media/music/iron-gate-anthem.m4a
+Paper Comet | 145.001 | 0.5 | https://wsos.app/media/music/paper-comet.m4a
+Sugar Glass Sky | 150 | 0.5 | https://wsos.app/media/music/sugar-glass-sky.m4a
+Rain Engine | 174.001 | 0.5 | https://wsos.app/media/music/rain-engine.m4a
+
+Additional recordings: CC0-1.0 public domain dedication; converted to Ogg Vorbis
+OpenGameArt tracks sourced via https://github.com/MRsagi/dj-drosophila/blob/main/LICENSES.md
+Title | Artist | BPM | estimated offset (s) | source
+Hear What They Say | Kevin MacLeod | 116 | 0.025 | https://freepd.cn/music/track/hear-what-they-say
+Electro Phoenix | Play House | 124 | 0.03 | https://freemusicarchive.org/music/play-house/single/electro-phoenix/
+The Power Of The Beat | Play House | 124 | 0.035 | https://freemusicarchive.org/music/play-house/single/the-power-of-the-beat/
+Takeover (Abyss) | Deva / Kuesopop | 128 | 0.035 | https://opengameart.org/content/kuesopop-takeover-electronic-music
+Celestial Harmony | vitalezzz | 130 | 0.03 | https://opengameart.org/content/celestial-harmony
+Freeflow | iamoneabe | 135 | 0.015 | https://opengameart.org/content/freeflow
+Ocean Trance | MintoDog | 140 | 0.05 | https://opengameart.org/content/ocean-trance
+Play Techno | Play House | 140 | 0.03 | https://freemusicarchive.org/music/play-house/single/play-techno/
+Technomania101 | Fupi | 142 | 0.01 | https://opengameart.org/content/technomania101-2000s-europop-electronic-dance-music
+Drive | Zane Little Music | 175 | 0.035 | https://opengameart.org/content/drive-0
+铃儿响叮当 · Jingle Bells (Electro Swing) | WSOS · James Lord Pierpont (1857) | 123.998 | 0.5 | https://wsos.app/media/music/jingle-bells-electro-swing.m4a | CC0-1.0 arrangement and recording
+
+[2026-12-25 扩充 20 首，总计 56 首] Part 1: 原创中英文人声歌曲（共 12 首）
+以下 12 首为 RhythmStudio 项目专属委托 SeedMusic 文生音乐生成的完整原创歌曲（非任何商业歌曲翻唱或采样，词曲旋律与录音均为本次新生成），可随本项目在 GitHub、PICO Vibe Lab 免费或商业分发，无第三方版权限制。
+破风拳歌 (zh-guofeng-rock) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 129.199 | 本项目专属生成音频，可随项目再分发与商业使用
+心跳节拍 (zh-pop-dance) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 123.047 | 本项目专属生成音频，可随项目再分发与商业使用
+逆风上场 (zh-pop-rock) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 135.999 | 本项目专属生成音频，可随项目再分发与商业使用
+重拳出击 (zh-hiphop) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 129.199 | 本项目专属生成音频，可随项目再分发与商业使用
+山河律动 (zh-guofeng-edm) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 132.512 | 本项目专属生成音频，可随项目再分发与商业使用
+霓虹律动 (zh-disco-funk) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 120.185 | 本项目专属生成音频，可随项目再分发与商业使用
+青春出拳 (zh-pop-punk) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 143.555 | 本项目专属生成音频，可随项目再分发与商业使用
+战鼓雷鸣 (zh-war-drum) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 126.048 | 本项目专属生成音频，可随项目再分发与商业使用
+Move Your Feet (en-dance-pop) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 123.047 | 本项目专属生成音频，可随项目再分发与商业使用
+Rise and Fight (en-stadium-rock) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 132.512 | 本项目专属生成音频，可随项目再分发与商业使用
+Push It Harder (en-hiphop-workout) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 129.199 | 本项目专属生成音频，可随项目再分发与商业使用
+Higher Voltage (en-edm-anthem) | 本项目原创歌词提示与曲风创作 · SeedMusic AI 人声演唱生成 | BPM 139.675 | 本项目专属生成音频，可随项目再分发与商业使用
+
+[2026-12-25 扩充 20 首] Part 2: Kevin MacLeod CC BY 4.0 曲目（共 8 首）
+作曲家 Kevin MacLeod (incompetech.com)，许可证 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已按要求在游戏内曲目艺术家栏与本文件署名。
+曲名 | 作者与署名 | 改编/演唱 | BPM | 来源 | 许可证
+Habanera | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 109.957 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Habanera.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示
+Hall of the Mountain King | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 114.844 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hall%20of%20the%20Mountain%20King.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示
+Egmont Overture Finale | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 151.999 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Egmont%20Overture%20Finale.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示
+Monkeys Spinning Monkeys | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 143.555 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示
+Fluffing a Duck | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 123.047 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示
+Wagon Wheel - Electronic | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 156.605 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wagon%20Wheel%20-%20Electronic.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示
+The Entertainer | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 92.285 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Entertainer.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示
+Malt Shop Bop | Kevin MacLeod (incompetech.com) | 演唱/编曲见曲名备注 | BPM 147.656 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Malt%20Shop%20Bop.mp3 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | 游戏内曲名与署名已展示

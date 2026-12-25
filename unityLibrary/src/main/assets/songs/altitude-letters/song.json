@@ -1,0 +1,143 @@
+{
+  "id": "altitude-letters",
+  "title": "Altitude Letters",
+  "artist": "WSOS · CC0",
+  "audio": "audio.mp3",
+  "duration": 70.570703,
+  "bpm": 137.997,
+  "offset": 0.5,
+  "charts": {
+    "box.easy": {
+      "file": "chart.easy.json",
+      "format": 2,
+      "notes": 83,
+      "duration": 70.570703
+    },
+    "box.normal": {
+      "file": "chart.normal.json",
+      "format": 2,
+      "notes": 111,
+      "duration": 70.570703
+    },
+    "box.hard": {
+      "file": "chart.hard.json",
+      "format": 2,
+      "notes": 184,
+      "duration": 70.570703
+    },
+    "sword.easy": {
+      "file": "chart.sword.easy.json",
+      "format": 2,
+      "notes": 103,
+      "duration": 70.570703
+    },
+    "sword.normal": {
+      "file": "chart.sword.normal.json",
+      "format": 2,
+      "notes": 139,
+      "duration": 70.570703
+    },
+    "sword.hard": {
+      "file": "chart.sword.hard.json",
+      "format": 2,
+      "notes": 227,
+      "duration": 70.570703
+    },
+    "box.intro": {
+      "file": "chart.intro.json",
+      "format": 2,
+      "notes": 60,
+      "duration": 70.570703
+    },
+    "box.advanced": {
+      "file": "chart.advanced.json",
+      "format": 2,
+      "notes": 145,
+      "duration": 70.570703
+    },
+    "sword.intro": {
+      "file": "chart.sword.intro.json",
+      "format": 2,
+      "notes": 75,
+      "duration": 70.570703
+    },
+    "sword.advanced": {
+      "file": "chart.sword.advanced.json",
+      "format": 2,
+      "notes": 182,
+      "duration": 70.570703
+    }
+  },
+  "stats": {
+    "box.easy": {
+      "notes": 83,
+      "hpm": 62.92,
+      "bodyMoves": 9,
+      "peakHPM": 78,
+      "kcalPerKg": 0.09880339166337429
+    },
+    "sword.easy": {
+      "notes": 103,
+      "hpm": 81.62,
+      "bodyMoves": 7,
+      "peakHPM": 108,
+      "kcalPerKg": 0.1150619389026661
+    },
+    "box.normal": {
+      "notes": 111,
+      "hpm": 86.72,
+      "bodyMoves": 9,
+      "peakHPM": 114,
+      "kcalPerKg": 0.1147428222975415
+    },
+    "sword.normal": {
+      "notes": 139,
+      "hpm": 110.53,
+      "bodyMoves": 9,
+      "peakHPM": 132,
+      "kcalPerKg": 0.13723392734354106
+    },
+    "box.hard": {
+      "notes": 184,
+      "hpm": 148.79,
+      "bodyMoves": 9,
+      "peakHPM": 192,
+      "kcalPerKg": 0.15601145096629096
+    },
+    "sword.hard": {
+      "notes": 227,
+      "hpm": 182.8,
+      "bodyMoves": 12,
+      "peakHPM": 222,
+      "kcalPerKg": 0.18803631798537818
+    },
+    "box.intro": {
+      "notes": 60,
+      "hpm": 43.36,
+      "bodyMoves": 9,
+      "peakHPM": 60,
+      "kcalPerKg": 0.08612858602920812
+    },
+    "box.advanced": {
+      "notes": 145,
+      "hpm": 115.63,
+      "bodyMoves": 9,
+      "peakHPM": 150,
+      "kcalPerKg": 0.1339887320983745
+    },
+    "sword.intro": {
+      "notes": 75,
+      "hpm": 57.81,
+      "bodyMoves": 7,
+      "peakHPM": 72,
+      "kcalPerKg": 0.09886365238537476
+    },
+    "sword.advanced": {
+      "notes": 182,
+      "hpm": 144.54,
+      "bodyMoves": 12,
+      "peakHPM": 174,
+      "kcalPerKg": 0.16324223575879207
+    }
+  }
+}
